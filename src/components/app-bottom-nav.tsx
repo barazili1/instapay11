@@ -14,11 +14,10 @@ const items = [
 ];
 
 export function AppBottomNav() {
-  const { pathname, isLoading } = useRouterState({
-    select: (state) => ({ pathname: state.location.pathname, isLoading: state.isLoading }),
+  const pathname = useRouterState({
+    select: (state) => state.location.pathname,
   });
-  const visible =
-    !isLoading && (pathname === "/home" || pathname === "/transfersimulator");
+  const visible = pathname === "/home" || pathname === "/transfersimulator";
 
   return (
     <nav
