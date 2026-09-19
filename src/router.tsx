@@ -15,11 +15,13 @@ export const getRouter = () => {
       // - into PIN: slides up
       // - into the transfer page: slides right (50ms)
       // - back home from transfer: slides left (50ms)
-      // - back home from success: slides left, slightly slower
+      // - PIN -> success: smooth slide (100ms)
+      // - back home from success: slides left (50ms)
       types: ({ fromLocation, toLocation }) => {
         const to = toLocation?.pathname;
         const from = fromLocation?.pathname;
         if (to === "/pin") return ["vt-up"];
+        if (to === "/success-simulator") return ["vt-success"];
         if (to === "/" || to === "/home") {
           if (from === "/success-simulator") return ["vt-back"];
           if (from === "/transfersimulator") return ["vt-left"];
