@@ -29,7 +29,7 @@ function Index() {
     const showProgress = window.setTimeout(() => setPhase("progress"), 1000);
 
     const minWait = new Promise<void>((resolve) =>
-      window.setTimeout(resolve, 3000),
+      window.setTimeout(resolve, 5000),
     );
     const maxWait = new Promise<void>((resolve) =>
       window.setTimeout(resolve, 9000),
