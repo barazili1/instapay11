@@ -71,7 +71,7 @@ export function AppBottomNav() {
               to={item.to}
               className={`nav-item${active ? " active" : ""}`}
               aria-label={item.label}
-              tabIndex={visible ? 0 : -1}
+              tabIndex={shown ? 0 : -1}
               preload="intent"
             >
               {content}
@@ -85,7 +85,7 @@ export function AppBottomNav() {
             type="button"
             className="nav-item"
             aria-label={item.label}
-            tabIndex={visible ? 0 : -1}
+            tabIndex={shown ? 0 : -1}
           >
             {content}
           </button>
