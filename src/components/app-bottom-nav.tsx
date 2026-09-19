@@ -45,9 +45,9 @@ export function AppBottomNav() {
 
   return (
     <nav
-      className={`bottom-nav${visible ? " is-visible" : ""}`}
+      className={`bottom-nav${shown ? " is-visible" : ""}`}
       aria-label="التنقل"
-      aria-hidden={!visible}
+      aria-hidden={!shown}
       dir="rtl"
       lang="ar"
     >
