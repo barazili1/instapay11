@@ -47,7 +47,7 @@ export function readWallet(): WalletState {
     const parsed = JSON.parse(raw) as Partial<WalletState>;
     return {
       balance: typeof parsed.balance === "number" ? parsed.balance : INITIAL_BALANCE,
-      transactions: Array.isArray(parsed.transactions) ? parsed.transactions : [],
+      transactions: Array.isArray(parsed.transactions) ? parsed.transactions.slice(0, 8) : [],
     };
   } catch {
     return defaultState;
@@ -79,7 +79,7 @@ export function recordTransfer(input: {
   };
   writeWallet({
     balance: state.balance - (input.amount + input.fee),
-    transactions: [tx, ...state.transactions],
+    transactions: [tx, ...state.transactions].slice(0, 8),
   });
   return tx;
 }
