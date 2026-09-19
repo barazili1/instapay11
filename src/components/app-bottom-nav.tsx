@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import navHome from "@/assets/nav-home.png";
 import navSend from "@/assets/nav-send.png";
@@ -18,6 +19,29 @@ export function AppBottomNav() {
     select: (state) => state.location.pathname,
   });
   const visible = pathname === "/home" || pathname === "/transfersimulator";
+
+  // The splash page must never show the nav. When the router navigates from
+  // the splash ("/") the pathname updates before the splash has finished
+  // animating out, so wait slightly longer than the entry animation before
+  // revealing the bar.
+  const [ready, setReady] = useState(false);
+  const cameFromSplash = useRef(false);
+
+  useEffect(() => {
+    if (pathname === "/") {
+      cameFromSplash.current = true;
+      setReady(false);
+      return;
+    }
+    if (!cameFromSplash.current) {
+      setReady(true);
+      return;
+    }
+    const t = window.setTimeout(() => setReady(true), 260);
+    return () => window.clearTimeout(t);
+  }, [pathname]);
+
+  const shown = visible && ready;
 
   return (
     <nav
