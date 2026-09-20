@@ -1918,8 +1918,8 @@
 }
 
 .confirm-extra-details > div:last-child { border-bottom: 0; }
-.confirm-extra-details span { color: var(--confirm-muted); font-size: 11px; }
-.confirm-extra-details strong { font-size: 11px; font-weight: 500; }
+.confirm-extra-details span { color: var(--confirm-muted); font-size: 12.5px; }
+.confirm-extra-details strong { font-size: 12.5px; font-weight: 500; }
 
 .confirm-ipn {
   width: 78px;
@@ -1944,7 +1944,7 @@
   border-radius: 14px;
   background: var(--confirm-paper);
   color: var(--confirm-violet);
-  font-size: 13px;
+  font-size: 14.5px;
   text-decoration: underline;
 }
 .confirm-submit:disabled { cursor: wait; opacity: 0.82; }
