@@ -1806,7 +1806,7 @@
   align-items: center;
   justify-content: space-between;
   min-height: 34px;
-  font-size: 10px;
+  font-size: 13px;
 }
 
 .confirm-summary-label { display: inline-flex; align-items: center; gap: 10px; }
@@ -1814,7 +1814,7 @@
 
 .confirm-summary-total {
   border-top: 2px solid oklch(1 0 0 / 0.2);
-  font-size: 11px !important;
+  font-size: 14px !important;
 }
 
 .confirm-parties { margin-top: 15px; }
@@ -1836,9 +1836,9 @@
 
 .confirm-party img { width: 43px; height: 50px; object-fit: contain; }
 .confirm-party > div { min-width: 0; text-align: right; }
-.confirm-party p { margin: 1px 0; font-size: 10px; }
-.confirm-party small { display: block; color: var(--confirm-muted); font-size: 8px; }
-.confirm-party span { color: var(--confirm-muted); font-size: 9px; }
+.confirm-party p { margin: 1px 0; font-size: 13px; }
+.confirm-party small { display: block; color: var(--confirm-muted); font-size: 11px; }
+.confirm-party span { color: var(--confirm-muted); font-size: 12px; }
 
 .confirm-sender > div { direction: rtl; }
 .confirm-sender p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
