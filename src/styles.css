@@ -1756,7 +1756,7 @@
 
 .confirm-header h1 {
   margin: 0;
-  font-size: 17px;
+  font-size: 13px;
   font-weight: 700;
 }
 
@@ -1786,12 +1786,12 @@
 
 .confirm-amount strong {
   font-family: var(--font-arabic);
-  font-size: clamp(38px, 11vw, 56px);
+  font-size: clamp(34px, calc(11vw - 4px), 52px);
   font-weight: 700;
   line-height: 1.08;
 }
 
-.confirm-amount span { margin-top: 4px; font-size: 18px; }
+.confirm-amount span { margin-top: 4px; font-size: 14px; }
 
 .confirm-summary {
   margin-top: 16px;
@@ -1806,7 +1806,7 @@
   align-items: center;
   justify-content: space-between;
   min-height: 34px;
-  font-size: 14px;
+  font-size: 10px;
 }
 
 .confirm-summary-label { display: inline-flex; align-items: center; gap: 10px; }
@@ -1814,7 +1814,7 @@
 
 .confirm-summary-total {
   border-top: 2px solid oklch(1 0 0 / 0.2);
-  font-size: 15px !important;
+  font-size: 11px !important;
 }
 
 .confirm-parties { margin-top: 15px; }
@@ -1836,9 +1836,9 @@
 
 .confirm-party img { width: 43px; height: 50px; object-fit: contain; }
 .confirm-party > div { min-width: 0; text-align: right; }
-.confirm-party p { margin: 1px 0; font-size: 14px; }
-.confirm-party small { display: block; color: var(--confirm-muted); font-size: 12px; }
-.confirm-party span { color: var(--confirm-muted); font-size: 13px; }
+.confirm-party p { margin: 1px 0; font-size: 10px; }
+.confirm-party small { display: block; color: var(--confirm-muted); font-size: 8px; }
+.confirm-party span { color: var(--confirm-muted); font-size: 9px; }
 
 .confirm-sender > div { direction: rtl; }
 .confirm-sender p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -1879,7 +1879,7 @@
 .confirm-wallet-icon svg { width: 25px; height: 25px; }
 .confirm-recipient p { font-weight: 700; }
 .confirm-recipient p span { margin-left: 8px; font-weight: 400; }
-.confirm-recipient strong { display: block; margin-top: 4px; font-size: 13px; font-weight: 500; }
+.confirm-recipient strong { display: block; margin-top: 4px; font-size: 9px; font-weight: 500; }
 
 .confirm-details {
   align-self: center;
@@ -1894,7 +1894,7 @@
   background: oklch(1 0 0 / 0.24);
   color: var(--confirm-paper);
   font-family: inherit;
-  font-size: 16px;
+  font-size: 12px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -1918,8 +1918,8 @@
 }
 
 .confirm-extra-details > div:last-child { border-bottom: 0; }
-.confirm-extra-details span { color: var(--confirm-muted); font-size: 15px; }
-.confirm-extra-details strong { font-size: 15px; font-weight: 500; }
+.confirm-extra-details span { color: var(--confirm-muted); font-size: 11px; }
+.confirm-extra-details strong { font-size: 11px; font-weight: 500; }
 
 .confirm-ipn {
   width: 78px;
@@ -1944,7 +1944,7 @@
   border-radius: 14px;
   background: var(--confirm-paper);
   color: var(--confirm-violet);
-  font-size: 17px;
+  font-size: 13px;
   text-decoration: underline;
 }
 .confirm-submit:disabled { cursor: wait; opacity: 0.82; }
