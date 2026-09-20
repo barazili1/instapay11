@@ -1879,7 +1879,7 @@
 .confirm-wallet-icon svg { width: 25px; height: 25px; }
 .confirm-recipient p { font-weight: 700; }
 .confirm-recipient p span { margin-left: 8px; font-weight: 400; }
-.confirm-recipient strong { display: block; margin-top: 4px; font-size: 12px; font-weight: 500; }
+.confirm-recipient strong { display: block; margin-top: 4px; font-size: 14px; font-weight: 500; }
 
 .confirm-details {
   align-self: center;
@@ -2075,8 +2075,8 @@
 }
 .success-message { margin: 8px 0 0; text-align: center; font-size: 22px; }
 .success-amount { display: grid; justify-items: center; margin-top: 24px; }
-.success-amount strong { font: 700 46px/1.1 var(--font-arabic); }
-.success-amount strong span { color: var(--success-orange); font-size: 30px; }
+.success-amount strong { font: 700 43px/1.1 var(--font-arabic); }
+.success-amount strong span { color: var(--success-orange); font-size: 27px; }
 .success-amount small { margin-top: 6px; color: var(--success-muted); font-size: 13px; }
 
 .success-receipt {
@@ -2131,7 +2131,7 @@
   color: var(--success-orange) !important;
 }
 .success-wallet svg { width: 27px; height: 27px; }
-.success-to p { font-size: 16px; font-weight: 700; }
+.success-to p { font-size: 13px; font-weight: 700; }
 .success-to p span { margin-left: 7px; font-weight: 400; }
 .success-to strong { display: block; margin-top: 3px; color: var(--success-muted); font-size: 13px; font-weight: 400; }
 .success-star { position: absolute; left: 20px; top: 31px; width: 25px; height: 25px; color: var(--success-orange); }
@@ -2147,7 +2147,7 @@
   background: transparent;
   color: var(--success-orange);
   font-family: inherit;
-  font-size: 17px;
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -2173,7 +2173,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
-  font-size: 17px;
+  font-size: 14px;
 }
 .success-detail-row .success-detail-label { color: oklch(0.32 0.02 267); }
 .success-detail-row .success-detail-value { color: var(--success-ink); text-align: left; }
@@ -2210,15 +2210,15 @@
   .success-visual { width: 175px; height: 125px; margin-top: 2px; }
   .success-message { margin-top: 2px; font-size: 17px; }
   .success-amount { margin-top: 8px; }
-  .success-amount strong { font-size: 34px; }
+  .success-amount strong { font-size: 31px; }
   .success-amount small { margin-top: 2px; font-size: 14px; }
   .success-receipt { margin-top: 10px; }
   .success-party { min-height: 66px; padding-block: 6px; }
   .success-divider-check { top: 65px; }
-  .success-more { margin-top: 10px; font-size: 15px; }
+  .success-more { margin-top: 10px; font-size: 12px; }
   .success-details { gap: 10px; margin-top: 12px; }
   .success-detail-card { gap: 9px; padding: 12px 14px; }
-  .success-detail-row { font-size: 15px; }
+  .success-detail-row { font-size: 12px; }
   .success-ipn { width: 80px; margin-bottom: 20px; }
 }
 
