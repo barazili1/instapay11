@@ -1879,7 +1879,7 @@
 .confirm-wallet-icon svg { width: 25px; height: 25px; }
 .confirm-recipient p { font-weight: 700; }
 .confirm-recipient p span { margin-left: 8px; font-weight: 400; }
-.confirm-recipient strong { display: block; margin-top: 4px; font-size: 9px; font-weight: 500; }
+.confirm-recipient strong { display: block; margin-top: 4px; font-size: 10px; font-weight: 500; }
 
 .confirm-details {
   align-self: center;
