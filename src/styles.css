@@ -592,7 +592,7 @@
 
 .tx-head strong {
   font-size: 1.35rem;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .tx-status {
@@ -946,7 +946,7 @@
 
   .tx-head strong {
     font-size: 1rem;
-    font-weight: 600;
+    font-weight: 400;
   }
 
   .tx-badge {
