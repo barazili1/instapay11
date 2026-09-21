@@ -548,8 +548,8 @@
 .service-icon {
   display: grid;
   place-items: center;
-  width: 3.4rem;
-  height: 3.4rem;
+  width: calc(3.4rem + 5px);
+  height: calc(3.4rem + 5px);
   border-radius: 1rem;
   background: var(--home-orange-soft);
   color: var(--home-orange);
@@ -906,8 +906,8 @@
 
   .service-icon {
     display: block;
-    width: 3.8rem;
-    height: 3.8rem;
+    width: calc(3.8rem + 5px);
+    height: calc(3.8rem + 5px);
     border-radius: 0.7rem;
     object-fit: cover;
   }
